@@ -1,0 +1,9 @@
+langchain
+langchain-community
+sqlalchemy
+chromadb
+playwright
+ollama
+beautifulsoup4
+pandas
+colorama
