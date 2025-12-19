@@ -6,4 +6,8 @@ playwright
 ollama
 beautifulsoup4
 pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
 colorama
